@@ -6,7 +6,7 @@ Este repositório só distribui o app. O código fica em outro lugar.
 
 **[Baixar o app (sete-vidas.apk)](https://github.com/MSBenedicto/sete-vidas-app/raw/main/sete-vidas.apk)**
 
-Versão atual: c8067a2 (27/11/2026), com desafios em grupo.
+Versão atual: 0.4.0 (27/11/2026), com grupos. O número aparece no fim da tela de Configurações a partir da próxima versão; o que mudou em cada uma está na página de convite.
 
 ## Como instalar
 
