@@ -1,6 +1,6 @@
-// Gerado no build. Versão mwz4ew13.
-const CACHE = 'sete-vidas-mwz4ew13'
-const ARQUIVOS = ["./","./assets/nunito-63TK8RbS.ttf","./assets/index-DYCyNgup.css","./assets/index-CRdppx3O.js","./assets/nuvem-CHnCbUen.js","./manifest.webmanifest","./icone-192.png","./icone-512.png","./icone-maskable-512.png","./apple-touch-icon.png"]
+// Gerado no build. Versão 0.6.0 (mx33uhmy).
+const CACHE = 'sete-vidas-mx33uhmy'
+const ARQUIVOS = ["./","./assets/nunito-63TK8RbS.ttf","./assets/index-D1VaDHsa.css","./assets/index-BmKNOQKK.js","./assets/nuvem-BuoebJpb.js","./manifest.webmanifest","./icone-192.png","./icone-512.png","./icone-maskable-512.png","./apple-touch-icon.png"]
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(ARQUIVOS)).then(() => self.skipWaiting()))
 })
